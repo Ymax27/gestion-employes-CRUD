@@ -1,0 +1,15 @@
+{% extends "employe/base.html" %}
+
+{% block content %}
+    <form method="POST" class="space-y-4">
+        {% csrf_token %}        <!-- Qui genere un token unique et qui permet de securiser les formulaires -->
+        {{form.name}}
+        {{form.email}}
+        {{form.poste}}
+        {{form.salaire}}
+
+        <button type="submit" class="btn btn-primary">Enregistrer</button>
+    </form>
+
+
+{% endblock %}
